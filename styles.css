@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Source+Serif+4:wght@400;500;600&display=swap');
+
+:root {
+  --blue: #2439d4;
+  --yellow: #ffd43b;
+  --ink: #111a43;
+  --paper: #f0f1f5;
+  --line: #c8cad2;
+  --muted: #5e6370;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: #fff; font-family: "DM Sans", Arial, sans-serif; }
+a { color: inherit; }
+.site-header {
+  height: 58px; padding: 0 5.2%; display: flex; align-items: center; justify-content: space-between;
+  background: #fff; border-bottom: 1px solid #e5e6eb; font-size: 12px;
+}
+.wordmark { font-weight: 800; text-decoration: none; letter-spacing: -.3px; }
+nav { display: flex; gap: 24px; align-items: center; }
+nav a { text-decoration: none; color: #30364c; padding: 5px 0; }
+nav a:hover, nav a.active { text-decoration: underline; text-underline-offset: 4px; }
+.intro {
+  background: var(--blue); color: #fff; min-height: 390px; padding: 46px 5.2% 50px;
+  display: grid; grid-template-columns: 1.55fr .8fr; gap: 7%; align-items: center;
+}
+.eyebrow { margin: 0 0 20px; font-size: 11px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.intro h1 { color: var(--yellow); font-size: clamp(76px, 10vw, 142px); line-height: .83; letter-spacing: -.085em; margin: 0; font-weight: 900; }
+.intro-copy { max-width: 390px; font-size: 13px; line-height: 1.7; }
+.intro-copy p { margin: 0 0 13px; }
+.text-link { display: inline-block; margin-top: 7px; font-weight: 800; text-underline-offset: 4px; }
+.home-work { padding: 36px 5.2% 58px; background: var(--paper); display: grid; grid-template-columns: .82fr 1.18fr; gap: 30px 28px; }
+.home-piece { display: flex; flex-direction: column; gap: 9px; text-decoration: none; min-width: 0; }
+.home-piece img { width: 100%; height: 300px; object-fit: contain; background: #fff; display: block; }
+.home-piece span { font-size: 11px; color: #505665; }
+.piece-pumpkin img { height: 330px; }
+.piece-holiday img { height: 330px; background: #15111f; object-fit: cover; }
+.piece-invites img { height: 320px; object-fit: contain; }
+.piece-shirt img { height: 320px; }
+.piece-snoopy img { height: 360px; }
+.piece-lizard img { height: 360px; }
+footer { padding: 22px 5.2%; display: flex; justify-content: space-between; color: #646977; font-size: 10px; }
+.work-page, .resume-page { padding: 45px 5.2% 65px; }
+.page-heading { margin: 0 0 36px; }
+.page-heading .eyebrow { color: #777d8d; margin-bottom: 10px; }
+.page-heading h1 { font-size: clamp(48px, 7vw, 88px); letter-spacing: -.075em; line-height: .95; margin: 0; font-weight: 900; color: var(--ink); }
+.project-row {
+  display: grid; grid-template-columns: 1.12fr .88fr; gap: 5.5%; align-items: start;
+  padding: 28px 0 38px; border-top: 1px solid var(--line);
+}
+.project-row.reverse { grid-template-columns: .88fr 1.12fr; }
+.project-row.reverse .project-image { order: 2; }
+.project-row.reverse .project-notes { order: 1; }
+.project-image { margin: 0; min-width: 0; background: var(--paper); padding: 12px; }
+.project-image img { display: block; width: 100%; max-height: 520px; object-fit: contain; }
+.project-row:nth-of-type(2) .project-image { background: #171321; }
+.project-notes { max-width: 470px; padding-top: 4px; }
+.project-notes h2 { font-size: 25px; letter-spacing: -.045em; margin: 0 0 5px; }
+.made-in { color: var(--muted); font-size: 11px; margin: 0 0 24px; }
+.project-notes h3 { font-size: 12px; margin: 19px 0 5px; }
+.project-notes p:not(.made-in) { font-family: "Source Serif 4", Georgia, serif; color: #34394a; font-size: 15px; line-height: 1.55; margin: 0; }
+.split-invites { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: center; }
+.split-invites img { max-height: 420px; }
+.page-switch { border-top: 1px solid var(--line); padding-top: 22px; margin-top: 15px; }
+.page-switch a { font-size: 13px; font-weight: 800; text-underline-offset: 4px; }
+.resume-page { background: var(--paper); }
+.resume-sheet { max-width: 850px; margin: 0 auto; padding: 44px 52px; background: #fff; border: 1px solid #d5d7df; }
+.resume-top { display: flex; justify-content: space-between; gap: 24px; padding-bottom: 24px; border-bottom: 3px solid var(--blue); }
+.resume-top h2 { font-size: 38px; letter-spacing: -.06em; margin: 0 0 4px; }
+.resume-top p { margin: 0; font-size: 12px; color: var(--muted); }
+.resume-top .contact { text-align: right; line-height: 1.7; }
+.resume-section { padding: 20px 0 16px; border-bottom: 1px solid #e0e1e6; }
+.resume-section h3 { color: var(--blue); font-size: 12px; text-transform: uppercase; letter-spacing: .08em; margin: 0 0 10px; }
+.resume-section p { font-family: "Source Serif 4", Georgia, serif; font-size: 14px; line-height: 1.55; margin: 8px 0 0; }
+.resume-entry { display: flex; justify-content: space-between; gap: 20px; font-size: 13px; }
+.resume-entry div { display: flex; flex-direction: column; gap: 3px; }
+.resume-entry span, .resume-entry time { color: var(--muted); font-size: 11px; }
+.resume-section .edit-note { color: #777; font-family: "DM Sans", Arial, sans-serif; font-size: 11px; }
+.resume-warning { margin: 18px 0 0; color: #8b3c27; font-size: 11px; }
+.resume-page .page-switch { max-width: 850px; margin: 24px auto 0; }
+@media (max-width: 720px) {
+  .site-header { height: auto; min-height: 58px; padding: 14px 5%; align-items: flex-start; gap: 15px; flex-direction: column; }
+  nav { gap: 16px; flex-wrap: wrap; font-size: 11px; }
+  .intro { grid-template-columns: 1fr; gap: 30px; padding: 42px 6% 38px; }
+  .intro h1 { font-size: clamp(76px, 19vw, 120px); }
+  .intro-copy { max-width: 560px; }
+  .home-work { grid-template-columns: 1fr; padding: 25px 6% 40px; gap: 24px; }
+  .home-piece img, .piece-pumpkin img, .piece-holiday img, .piece-invites img, .piece-shirt img, .piece-snoopy img, .piece-lizard img { height: auto; max-height: 430px; }
+  .project-row, .project-row.reverse { grid-template-columns: 1fr; gap: 20px; padding: 22px 0 30px; }
+  .project-row.reverse .project-image, .project-row.reverse .project-notes { order: initial; }
+  .work-page, .resume-page { padding: 34px 6% 48px; }
+  .resume-sheet { padding: 28px 22px; }
+  .resume-top { flex-direction: column; }
+  .resume-top .contact { text-align: left; }
+  .resume-entry { flex-direction: column; gap: 5px; }
+  footer { padding: 18px 6%; }
+}
